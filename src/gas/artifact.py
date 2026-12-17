@@ -65,6 +65,8 @@ class ArtifactSet(enum.StrEnum):
     WANDERERS_TROUPE = "wanderers_troupe"
     GLADIATORS_FINALE = "gladiators_finale"
     BLOODSTAINED_CHIVALRY = "bloodstained_chivalry"
+    EMPYREAN_SOJOURN = "empyrean_sojourn"
+    EPOCHAL_ADVENT = "epochal_advent"
     UNKNOW = "unknow"
 
 

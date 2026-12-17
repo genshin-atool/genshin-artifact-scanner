@@ -85,6 +85,8 @@ _SET_KEYS = {
     artifact.ArtifactSet.WANDERERS_TROUPE: "wandererTroupe",
     artifact.ArtifactSet.GLADIATORS_FINALE: "gladiatorFinale",
     artifact.ArtifactSet.BLOODSTAINED_CHIVALRY: "bloodstainedChivalry",
+    artifact.ArtifactSet.EMPYREAN_SOJOURN: "EmpyreanSojourn",
+    artifact.ArtifactSet.EPOCHAL_ADVENT: "EpochalAdvent",
     artifact.ArtifactSet.UNKNOW: None,
 }
 
